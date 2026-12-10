@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://cantoneyes.github.io/sitemap.xml
+Sitemap: https://blog.cantoneyes.top/sitemap.xml
